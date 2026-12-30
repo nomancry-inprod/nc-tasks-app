@@ -22,7 +22,7 @@ Minimal starter proving the Nomancry (`nc`) + React + TypeScript + WASM workflow
 
 ## Current Implementation Status
 
-`src/main.nc` is a contract and codegen starter: its HTTP route handlers return stubbed/static responses, and `main()` prints `"nc-tasks-app ready"` and exits `0` without binding or listening on port `3000`. The `web/` directory contains `package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`, and `src/` (no `package-lock.json` is committed yet).
+`src/main.nc` implements an in-memory `TaskStore` with full CRUD operations (`store_create`, `store_get`, `store_update`, `store_delete`), input validation (`title` non-empty, `priority` in `1..=5`), JSON serialization, and an HTTP `dispatch()` handler covering `GET /health`, `GET /tasks`, `POST /tasks`, `POST /tasks/get`, `PATCH /tasks`, and `POST /tasks/delete` (plus `400`/`404`/`405` responses). On startup, `main()` runs end-to-end CRUD self-checks and verifies loopback bind on an ephemeral port (`127.0.0.1:0`). The annotated `#[get/post/patch]` functions keep their exact signatures for `nc gen client-ts` compatibility with `web/src/api.ts`. The `web/` directory contains `package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`, and `src/` (no `package-lock.json` is committed yet).
 
 ## Check and Regenerate Types & WASM
 
