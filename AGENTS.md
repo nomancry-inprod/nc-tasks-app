@@ -13,7 +13,7 @@ Starter template combining a Nomancry (`nc`) typed API and WASM validator module
 
 ## Conventions
 
-- Verify backend code with `nc check --manifest nc.toml` against `nc v4.4.0`.
+- Verify backend code with `nc check --manifest nc.toml` against `nc v0.0.41`.
 - Keep capability denials (`Proc`, `FS.Write`, `FFI`, `Net.Http`, `Net.Https`) intact unless the task requires changing them.
 - Keep `README.md` honest about stubbed handlers and missing frontend config files (`tsconfig.json`, `vite.config.*`, `package-lock.json`).
 - Use `nc`, `nomancry-inprod`, and `.nc` naming consistently.
