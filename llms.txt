@@ -1,0 +1,15 @@
+# nc-tasks-app
+
+> Minimal Nomancry (`nc`) + React + TypeScript + WASM starter template.
+
+## Overview
+
+- Demonstrates typed HTTP route schemas (`src/main.nc`), capability policy (`nc.toml`), and zero-capability WASM validators (`src/validators.nc`).
+- Route handlers in `src/main.nc` currently return stubbed/static values and `main()` prints `"nc-tasks-app ready"` without listening on a port.
+- Frontend scaffold under `web/` targets React 19, TypeScript, and Vite.
+
+## Links
+
+- README: https://github.com/nomancry-inprod/nc-tasks-app/blob/main/README.md
+- Compiler: https://github.com/nomancry-inprod/nomancry
+- Ecosystem portal: https://github.com/nomancry-inprod/.github
