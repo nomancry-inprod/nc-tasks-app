@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.jpg" alt="nc-tasks-app" width="220" />
+</p>
+
 # nc-tasks-app
 
 Minimal starter proving the **Nomancry (`nc`) + React + TypeScript + WASM** workflow without splitting into multiple backend services.
