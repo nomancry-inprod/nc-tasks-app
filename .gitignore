@@ -1,0 +1,5 @@
+.nc/
+.nc-cache/
+node_modules/
+web/node_modules/
+web/dist/
