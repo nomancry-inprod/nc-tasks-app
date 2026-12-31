@@ -8,7 +8,7 @@ Minimal starter proving the Nomancry (`nc`) + React + TypeScript + WASM workflow
 
 ## Requirements
 
-- Nomancry compiler `nc v0.0.41` (from `nomancry-inprod/nomancry`)
+- Nomancry compiler `nc v0.0.44` (from `nomancry-inprod/nomancry`)
 - Node.js 22+ and npm (for the `web/` frontend scaffold)
 
 ## Structure

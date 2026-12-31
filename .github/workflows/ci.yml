@@ -23,7 +23,7 @@ jobs:
 
       - uses: nomancry-inprod/setup-nc@v1
         with:
-          version: v0.0.41
+          version: v0.0.44
 
       - name: Check NC manifest and sources
         run: nc check --manifest nc.toml
